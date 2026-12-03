@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Eroberung – Stratego 3D Handbuch</title><link rel="stylesheet" href="stil.css"></head>
+<body><header class="top"><div class="in"><a class="logo" href="index.html">STRATEGO 3D · HANDBUCH</a>
+<nav><a href="index.html">Start</a><a href="bedienung.html">Bedienung</a><a href="mechaniken.html">Mechaniken</a><a href="bauen.html">Bauen &amp; Gebäude</a><a href="feldzug.html">Feldzug</a><a href="eroberung.html" class=on>Eroberung</a><a href="modi.html">Spielmodi</a><a href="karten.html">Karten</a><a href="geschichte.html">Geschichte</a><a href="einheiten.html">Alle Einheiten</a><a href="changelog.html">Änderungen</a></nav></div></header>
+<main>
+<h1>Eroberung</h1>
+<p class="lead">Die Welt Zug um Zug erobern: Auf einer plastischen Landkarte mit Grenzen, Flüssen, Gebirgen, Städten und
+Häfen führt man ein historisches Reich – baut Regionen aus, hebt Truppen aus, schickt Heere unter Feldherren ins Feld,
+schließt Verträge und erklärt Kriege. Ein Zug ist ein Monat. Jede Schlacht kann man selbst führen, berechnen lassen oder
+ansehen. 285 Regionen, 47 Reiche, 34 Kulturen und 42 Erkenntnisse von der Antike bis zur
+Linienzeit – allein gegen die KI, zu mehreren am selben PC oder mit Mitspielern im Browser.</p>
+<figure class=shot><img loading=lazy width=1280 height=720 src="bilder/eroberung/karte.jpg" alt="Die Karte: Reiche mit ihren Farben, Städte, Häfen und Heere – oben Schatz, Forschung, Datum und die Fenster"><figcaption>Die Karte: Reiche mit ihren Farben, Städte, Häfen und Heere – oben Schatz, Forschung, Datum und die Fenster</figcaption></figure>
+
+<div class="toc">
+<a href="#start">Ein neues Spiel</a><a href="#karten">Karten und Szenarien</a><a href="#bedienung">Bedienung</a>
+<a href="#zug">Ein Zug ist ein Monat</a><a href="#regionen">Regionen, Ordnung und Einnahmen</a><a href="#bauten">Bauten</a>
+<a href="#heere">Heere und Aushebung</a><a href="#marsch">Marsch und Gelände</a><a href="#versorgung">Proviant, Munition, Moral</a>
+<a href="#feldherren">Feldherren</a><a href="#neutrale">Neutrale Regionen</a><a href="#belagerung">Belagerung und Sturm</a>
+<a href="#geraet">Kriegsgerät</a><a href="#schlachten">Schlachten</a><a href="#forschung">Forschung</a>
+<a href="#waffenkammer">Waffenkammer und Kriegskünste</a><a href="#diplomatie">Diplomatie</a>
+<a href="#eigenheiten">Eigenheiten der Reiche</a><a href="#mehrspieler">Mehrspieler und Speichern</a>
+</div>
+
+<h2 id="start">Ein neues Spiel</h2>
+<p>Hauptmenü → Einzelspieler → <b>Eroberung</b>. Ein vorhandener Spielstand erscheint oben mit <b>Fortsetzen</b>
+(automatisch gespeichert oder selbst gespeichert), darunter <b>Neues Spiel</b>. Auf der Einrichtungsseite wählt man:</p>
+<div class=tbl><table>
+<tr><th>Einstellung</th><th>Bedeutung</th></tr>
+<tr><td><b>Karte</b></td><td>Die ganze Welt oder ein Kontinent – siehe <a href="#karten">Karten</a>.</td></tr>
+<tr><td><b>Zeit</b></td><td><b>Feste Epoche:</b> Alle spielen in einer Epoche oder einem Zeitraum (Beginn – Bis), mit
+den Truppen und Erkenntnissen dieser Zeit. <b>Historische Entwicklung:</b> Die Reiche beginnen in der Startepoche und
+erforschen den Weg in die nächste – das Datum läuft mit dem Fortschritt der führenden Macht.</td></tr>
+<tr><td><b>Szenario</b></td><td>Die historische Ausgangslage – welche Reiche es gibt und wem welches Land gehört.</td></tr>
+<tr><td><b>Start</b></td><td><ul><li><b>Ausgeglichen (ein Kerngebiet)</b></li><li><b>Kerngebiet mit Umland</b></li><li><b>Historische Stammlande</b></li><li><b>Historische Ausdehnung</b></li></ul>Kerngebiet ist ausgeglichen (jedes Reich mit Hauptstadt und wenig Land), die
+historische Ausdehnung zeigt die Welt, wie sie im Szenario-Jahr wirklich aussah. Alles übrige Land ist neutral.</td></tr>
+<tr><td><b>Sieg</b></td><td><b>Vorherrschaft:</b> wer zuerst 55 % der Regionen hält (große Reiche brauchen mehr).
+<b>Punkte:</b> nach dem Zuglimit (60 bis 480 Monate) gewinnt die höchste Punktzahl – je Region 10 Punkte, dazu
+Bevölkerung, Erkenntnisse, Schatz und Siege. <b>Endlos:</b> ohne Ende. Sind alle Rivalen untergegangen, ist das Spiel ebenfalls
+entschieden; danach kann man endlos weiterspielen.</td></tr>
+<tr><td><b>KI</b></td><td>Leicht, Normal oder Schwer (Stärke und Einnahmen der KI-Reiche, siehe unten).</td></tr>
+<tr><td><b>Heere, Startgold</b></td><td>Wie groß die Heere zu Beginn sind und wie viel Gold jedes Reich hat
+(300 bis 2.500).</td></tr>
+<tr><td><b>Reiche</b></td><td>Rechts die Liste der Reiche im Szenario. Ein Klick wechselt: <b>Mensch</b> / <b>KI</b> /
+<b>Neutral</b> (das Land bleibt, aber ohne Herrscher) / <b>Aus</b>; in der Mehrspieler-Lobby zusätzlich <b>Browser 1–3</b>.</td></tr>
+</table></div>
+<figure class=shot><img loading=lazy width=1280 height=720 src="bilder/eroberung/menue.jpg" alt="Die Einrichtung: Karte, Zeit, Szenario, Start, Sieg und rechts die Reiche"><figcaption>Die Einrichtung: Karte, Zeit, Szenario, Start, Sieg und rechts die Reiche</figcaption></figure>
+<div class=tbl><table><tr><th>KI-Stufe</th><th class=num>Kampfkraft</th><th class=num>Einnahmen</th></tr><tr><td><b>Leicht</b></td><td class=num>×0,75</td><td class=num>×0,8</td></tr><tr><td><b>Normal</b></td><td class=num>×1</td><td class=num>×1</td></tr><tr><td><b>Schwer</b></td><td class=num>×1,3</td><td class=num>×1,2</td></tr></table></div>
+
+<h2 id="karten">Karten und Szenarien</h2>
+<div class=tbl><table><tr><th>Karte</th><th>Umfang</th><th class=num>Regionen</th></tr><tr><td><b>Welteroberung</b></td><td>Die ganze bekannte Welt</td><td class=num>285</td></tr><tr><td><b>Europa, Nordafrika &amp; Vorderasien</b></td><td>Vom Atlantik bis Persien, vom Nordkap bis zur Sahara</td><td class=num>149</td></tr><tr><td><b>Asien</b></td><td>Von Arabien bis Japan, von Sibirien bis Java</td><td class=num>98</td></tr><tr><td><b>Afrika &amp; Arabien</b></td><td>Vom Mittelmeer bis zum Kap</td><td class=num>58</td></tr><tr><td><b>Nordamerika</b></td><td>Von Mexiko bis zur Hudsonbucht</td><td class=num>31</td></tr><tr><td><b>Südamerika</b></td><td>Von der Karibik bis Patagonien</td><td class=num>21</td></tr></table></div>
+<div class=tbl><table><tr><th>Szenario</th><th>Beginn</th><th>Epoche</th><th class=num>Reiche</th><th>Lage</th></tr><tr><td><b>Zeit der Punischen Kriege</b></td><td>218 v. Chr.</td><td>Antike</td><td class=num>14</td><td>218 v. Chr.: Hannibal bricht von Spanien nach Italien auf. Rom, Karthago, die Nachfolger Alexanders, Gallier und Germanen ringen um das Mittelmeer; im Osten einen Qin und Han China.</td></tr><tr><td><b>Rom auf dem Höhepunkt</b></td><td>117 n. Chr.</td><td>Antike</td><td class=num>8</td><td>117 n. Chr.: Kaiser Trajan stirbt, das Imperium reicht von Britannien bis an den Persischen Golf. Rom ist übermächtig – aber kann es diese Grenzen halten?</td></tr><tr><td><b>Das Reich Karls des Großen</b></td><td>814 n. Chr.</td><td>Frühmittelalter</td><td class=num>15</td><td>814: Karl der Große stirbt in Aachen. Sein Frankenreich umfasst halb Europa, in Bagdad herrschen die Abbasiden, in Córdoba die Umayyaden. Aus dem Norden kommen die Wikinger.</td></tr><tr><td><b>Der Dritte Kreuzzug</b></td><td>1190 n. Chr.</td><td>Hochmittelalter</td><td class=num>27</td><td>1190: Richard Löwenherz, Philipp II. und Friedrich Barbarossa ziehen gegen Saladin. In der Steppe eint ein junger Khan namens Temüdschin die Mongolen.</td></tr><tr><td><b>Zeit der Entdeckungen</b></td><td>1520 n. Chr.</td><td>Renaissance</td><td class=num>21</td><td>1520: Karl V. herrscht über Spanien und die Niederlande, Süleyman besteigt den osmanischen Thron, Cortés steht in Tenochtitlan. Portugiesische Schiffe kreuzen vor Indien.</td></tr><tr><td><b>Die Napoleonischen Kriege</b></td><td>1805 n. Chr.</td><td>Linienzeit</td><td class=num>19</td><td>1805: Napoleon ist Kaiser der Franzosen. Österreich und Russland marschieren, Großbritannien beherrscht die Meere, in Indien und Amerika wachsen neue Mächte.</td></tr></table></div>
+<p>Je nach Karte sind nur die Reiche spielbar, die dort Land oder ihre Hauptstadt haben. Gegen Kriegsgegner, die schon im
+Szenario-Jahr im Krieg lagen (etwa Rom und Karthago), beginnt das Spiel im Krieg.</p>
+
+<h2 id="bedienung">Bedienung</h2>
+<ul><li>Linksklick: Region oder Heer auswählen · Rechtsklick: ausgewähltes Heer dorthin marschieren lassen</li><li>Rechts ziehen / Q, E: drehen · Mausrad: zoomen · WASD/Pfeile: Karte schieben · Tab: nächstes Heer</li><li>Heere brauchen Bewegungspunkte (Gelände, Straßen, Flüsse, Winter). Im Feindesland zehren sie vom Proviant.</li><li>Neutrale Regionen reagieren auf dein Heer: Anschluss, Forderung (zahlen oder kämpfen) oder Widerstand.</li><li>Befestigte Städte: belagern (die Vorräte schwinden) oder stürmen – Kriegsgerät bricht die Mauern.</li><li>Schlachten: selbst führen, berechnen lassen oder zusehen. Ein Zug ist ein Monat.</li></ul>
+<p><b>Oben</b> stehen Reich, Epoche, Schatz mit Monatsbilanz, die laufende Forschung, die Zahl der Regionen und das
+Datum, rechts die Fenster <b>Reich</b> (Finanzen, Steuersatz, Feldherren, alle Regionen), <b>Forschung</b>,
+<b>Waffenkammer</b>, <b>Diplomatie</b> (mit der Zahl neuer Vorschläge), <b>Chronik</b> und <b>Menü</b> (Speichern,
+Hauptmenü, KI-Züge zeigen, KI-Tempo). <b>Unten</b> die letzten Meldungen, <b>Nächstes Heer</b> (<kbd>Tab</kbd>) und
+<b>Zug beenden</b>. <kbd>Esc</kbd> schließt Fenster und Auswahl, ohne Auswahl öffnet es das Menü.</p>
+<div class=shots><figure class=shot><img loading=lazy width=1280 height=720 src="bilder/eroberung/region.jpg" alt="Seitenfeld einer Region: Übersicht, Ausbau und Truppen"><figcaption>Seitenfeld einer Region: Übersicht, Ausbau und Truppen</figcaption></figure>
+<figure class=shot><img loading=lazy width=1280 height=720 src="bilder/eroberung/heer.jpg" alt="Seitenfeld eines Heeres: Feldherr, Bewegung, Proviant, Munition, Moral und die Bataillone"><figcaption>Seitenfeld eines Heeres: Feldherr, Bewegung, Proviant, Munition, Moral und die Bataillone</figcaption></figure></div>
+
+<h2 id="zug">Ein Zug ist ein Monat</h2>
+<p>Die Reiche ziehen nacheinander. Im eigenen Zug gibt man Befehle: bauen, ausheben, forschen, verhandeln und Heere
+bewegen. Mit <b>Zug beenden</b> ziehen die anderen Reiche – ihre Märsche sind auf der Karte zu sehen –, dann vergeht der
+Monat: Steuern und Handel kommen herein, Sold wird bezahlt, Bauten und Aushebungen werden fertig, die Forschung schreitet voran,
+Heere verbrauchen Proviant, Belagerte hungern, die Ordnung jeder Region bewegt sich auf ihren Zielwert zu und manchmal geschieht
+etwas (eine reiche Ernte, eine Seuche, Unruhen, ein Gelehrter am Hof). Jede Region hat ihre Jahreszeit; im Winter kostet jeder Schritt einen
+Bewegungspunkt mehr und Heere im Feindesland brauchen mehr Proviant. Nach jedem Monat wird automatisch gespeichert.</p>
+
+<h2 id="regionen">Regionen, Ordnung und Einnahmen</h2>
+<p>Jede Region hat Einwohner, Kultur, Wohlstand, Ackerbau und Schätze (Getreide, Wein, Silber, Pferde, Seide …). Sie bringt
+<b>Steuern</b> (nach Einwohnern und Wohlstand), <b>Handel</b> (nach Waren, Märkten, Häfen und Handelsabkommen) und
+<b>Bergbau</b> (Metalle). Der Steuersatz im Fenster Reich gilt für das ganze Reich: <b>Niedrig</b> ×0,7 (+10 Ordnung),
+<b>Normal</b> ×1, <b>Hoch</b> ×1,35 (−15 Ordnung). Dazu kommen Krongut und Hof (15 + 5 je Epoche). Ausgaben sind der Sold der
+Heere, die Besatzungen (40 % des Solds) und die Feldherren. Wer den Sold nicht zahlen kann, verliert Soldaten.</p>
+<p><b>Ordnung</b> (0–100) strebt jeden Monat ein Fünftel des Wegs zu ihrem Zielwert: Grundstimmung 55, Hauptstadt +15,
+Tempel +8 je Stufe, Truppen in der Region bis +15, eigene Kultur +10 (verwandte −3, fremde −15), Steuern, Entfernung zur
+Hauptstadt (bis −15), Kriegsschäden, Belagerung −10, Kriegsmüdigkeit und bei sehr großen Reichen bis −12. Unter 30 drohen
+<b>Aufstände</b> (je Punkt darunter 1,5 % je Monat): Sind genug Truppen da, wird der Aufstand niedergeschlagen, sonst sagt sich
+die Region los und wird neutral. Unter 20 lässt sich nichts ausheben. Fremde Kulturen nehmen mit der Zeit die Kultur des
+Herrschers an (Tempel beschleunigen das). <b>Kriegsschäden</b> durch Schlachten, Plünderung und Futtersuche kosten Einnahmen
+und Ordnung; im Reiter Ausbau lässt man sie in zwei Monaten zur Hälfte wiederaufbauen.</p>
+<figure class=shot><img loading=lazy width=1280 height=720 src="bilder/eroberung/reich.jpg" alt="Das Fenster Reich: Finanzen je Monat, Steuersatz, Feldherren und alle Regionen"><figcaption>Das Fenster Reich: Finanzen je Monat, Steuersatz, Feldherren und alle Regionen</figcaption></figure>
+
+<h2 id="bauten">Bauten</h2>
+<p>Je Region wird immer nur ein Projekt gebaut (Bau, Wiederaufbau oder Kriegsgerät). Jede Stufe kostet doppelt so viel
+wie die vorige; manche Stufen brauchen eine Erkenntnis.</p>
+<div class=tbl><table><tr><th>Bau</th><th>Stufen (Kosten, Bauzeit)</th><th>Wirkung</th></tr><tr><td><b>Feldwirtschaft</b></td><td>Feldwirtschaft (80 Gold, 2 Mon.) · Bewässerung (160 Gold, 3 Mon.) · Musterhöfe (320 Gold, 4 Mon.)</td><td>+20 % Ernte je Stufe, mehr Bevölkerung und Vorräte für Heere</td></tr><tr><td><b>Markt</b></td><td>Markt (100 Gold, 2 Mon.) · Handelshaus (200 Gold, 3 Mon.) · Börse (400 Gold, 4 Mon.)</td><td>+15 % Steuern und +20 % Handel je Stufe</td></tr><tr><td><b>Wege</b></td><td>Wege (90 Gold, 2 Mon.) · Straßen (180 Gold, 3 Mon.) · Chausseen (360 Gold, 4 Mon.)</td><td>Marsch durch die Region −1 Bewegungspunkt je Stufe (mindestens 1), +5 % Handel</td></tr><tr><td><b>Palisade</b></td><td>Palisade (120 Gold, 3 Mon.) · Steinmauer (240 Gold, 4 Mon.) · Festung (480 Gold, 6 Mon.)</td><td>Stärkt Verteidiger und Belagerte; ab der Steinmauer braucht der Angreifer Kriegsgerät</td></tr><tr><td><b>Exerzierplatz</b></td><td>Exerzierplatz (100 Gold, 2 Mon.) · Kaserne (200 Gold, 3 Mon.) · Militärakademie (400 Gold, 4 Mon.)</td><td>+30 % Rekruten je Stufe, Rekruten mit Erfahrung; Eliteeinheiten brauchen Stufe 2</td></tr><tr><td><b>Stallungen</b></td><td>Stallungen (100 Gold, 2 Mon.) · Gestüt (200 Gold, 3 Mon.) · Remonte (400 Gold, 3 Mon.)</td><td>Reiterei ausheben (schwere Reiterei ab Stufe 2); mit Pferdezucht ohne Stall</td></tr><tr><td><b>Werkstatt</b></td><td>Werkstatt (120 Gold, 2 Mon.) · Zeughaus (240 Gold, 3 Mon.) · Gießerei (480 Gold, 4 Mon.)</td><td>Kriegsgerät bauen (große Geräte ab Stufe 2, Pulvergeschütze ab Stufe 3), Munition nachfüllen</td></tr><tr><td><b>Anlegestelle</b><br><small>nur an der Küste</small></td><td>Anlegestelle (120 Gold, 2 Mon.) · Hafen (240 Gold, 3 Mon.) · Werft (480 Gold, 4 Mon.)</td><td>Seewege nutzen, +20 % Handel und Fisch je Stufe</td></tr><tr><td><b>Tempel</b></td><td>Tempel (80 Gold, 2 Mon.) · Heiligtum (160 Gold, 3 Mon.) · Kathedrale (320 Gold, 5 Mon.)</td><td>+8 Ordnung je Stufe, die Bevölkerung nimmt deine Kultur schneller an</td></tr><tr><td><b>Kornspeicher</b></td><td>Kornspeicher (60 Gold, 1 Mon.) · Magazin (120 Gold, 2 Mon.) · Großmagazin (240 Gold, 3 Mon.)</td><td>+3 Monate Vorrat bei Belagerung je Stufe, Heere füllen ihren Proviant hier voll auf</td></tr><tr><td><b>Bergwerk</b><br><small>nur mit Erz oder Metall</small></td><td>Bergwerk (120 Gold, 2 Mon.) · Tiefbau (240 Gold, 3 Mon.) · Hüttenwerk (480 Gold, 4 Mon.)</td><td>+40 % Ertrag aus Metallen je Stufe, Ausrüstung in der Waffenkammer 10 % billiger</td></tr></table></div>
+
+<h2 id="heere">Heere und Aushebung</h2>
+<p>Im Reiter <b>Truppen</b> einer eigenen Region hebt man Bataillone aus – die Truppen der eigenen Kultur und Epoche, dazu die
+Spezialtruppen des Reichs. Jedes Bataillon kostet Gold und <b>Rekruten</b> der Region (Elite 1,5, Tross 0,5), die jeden Monat
+nachwachsen (Kaserne +30 % je Stufe); es ist im nächsten Monat bereit und steht dann in der <b>Besatzung</b>. Reiterei
+braucht Stallungen (schwere Reiterei ein Gestüt, außer in Regionen mit Pferden), Eliteeinheiten eine Kaserne
+der Stufe 2, frühe Feuerwaffen eine Werkstatt; Geschütze gibt es als Kriegsgerät. Aus der Besatzung wählt man Bataillone und lässt sie als <b>neues Heer</b>
+ausrücken oder einem Heer in der Region anschließen.</p>
+<p>Ein Heer ohne Feldherrn umfasst höchstens <b>8</b> Bataillone, mit Feldherrn 10 + 2 × Führung (bis 20). Im Seitenfeld eines
+Heeres wählt man Bataillone an und kann sie <b>abspalten</b>, <b>in die Besatzung</b> geben, Heere <b>vereinigen</b>, im Feld
+<b>Munition fertigen</b>, das Heer <b>auflösen</b>, eine Region <b>einnehmen</b> oder <b>rasten</b> (die Moral erholt sich
+schneller). Der Sold richtet sich nach dem Wert der Truppen; geschwächte Bataillone kosten weniger.</p>
+
+<h2 id="marsch">Marsch und Gelände</h2>
+<p>Heer wählen, dann mit der rechten Maustaste auf das Ziel: Die Vorschau zeigt den Weg (grün in diesem Monat, gelb später), die
+Zahl der Monate und was dort wartet. Ein Heer hat je Monat 4 Bewegungspunkte, +0,5 je Punkt Beweglichkeit des Feldherrn, +2 wenn
+es nur aus Reitern besteht, −1 ab 17 Bataillonen und −1 bis −2 für schweres Kriegsgerät. Mit vollen Punkten ist ein Schritt immer
+möglich. Fremdes Land betritt man nur im Krieg – sonst fragt das Spiel, ob man den Krieg erklärt.</p>
+<div class=tbl><table><tr><th>Gelände</th><th class=num>Bewegungspunkte</th><th class=num>Verteidigung</th>
+<th class=num>Futtersuche</th></tr><tr><td><b>Ebene</b></td><td class=num>3</td><td class=num>+0 %</td><td class=num>100 %</td></tr><tr><td><b>Hügelland</b></td><td class=num>4</td><td class=num>+12 %</td><td class=num>80 %</td></tr><tr><td><b>Wald</b></td><td class=num>4</td><td class=num>+10 %</td><td class=num>70 %</td></tr><tr><td><b>Gebirge</b></td><td class=num>6</td><td class=num>+25 %</td><td class=num>40 %</td></tr><tr><td><b>Wüste</b></td><td class=num>4</td><td class=num>+5 %</td><td class=num>20 %</td></tr><tr><td><b>Steppe</b></td><td class=num>3</td><td class=num>+0 %</td><td class=num>60 %</td></tr><tr><td><b>Sumpf</b></td><td class=num>5</td><td class=num>+12 %</td><td class=num>50 %</td></tr><tr><td><b>Tundra &amp; Taiga</b></td><td class=num>5</td><td class=num>+5 %</td><td class=num>30 %</td></tr><tr><td><b>Urwald</b></td><td class=num>5</td><td class=num>+15 %</td><td class=num>60 %</td></tr><tr><td><b>Savanne</b></td><td class=num>3</td><td class=num>+0 %</td><td class=num>60 %</td></tr></table></div>
+<p>Straßen sparen je Stufe einen Punkt (mindestens 1). Ein Flussübergang kostet einen Punkt mehr (außer mit Straßen ab Stufe
+2) und stärkt den Verteidiger um 10 %, der Winter kostet einen Punkt mehr. <b>Seewege</b> über schmale Meerengen kosten 3
+Punkte, weitere Seewege den ganzen Monat und brauchen einen eigenen Hafen (Seemächte auch ohne); Ozeanfahrten dauern mehrere
+Monate und brauchen die passende Erkenntnis.</p>
+<figure class=shot><img loading=lazy width=1280 height=720 src="bilder/eroberung/marsch.jpg" alt="Marschvorschau: Rechtsklick auf das Ziel – grün noch in diesem Monat"><figcaption>Marschvorschau: Rechtsklick auf das Ziel – grün noch in diesem Monat</figcaption></figure>
+
+<h2 id="versorgung">Proviant, Munition, Moral</h2>
+<ul>
+<li><b>Proviant:</b> Vorrat für 2 Monate, +1 je Trosswagen, +0,25 je Punkt Disziplin des Feldherrn. Im eigenen oder
+verbündeten Land wird aufgefüllt (ganz mit Kornspeicher oder gutem Ackerbau). Im fremden Land braucht ein Heer 1 Monat Vorrat
+(im Winter 1,5) und findet je nach Gelände, Ackerbau und Jahreszeit Futter (große Heere nur die Hälfte) – das schädigt das Land.
+Ist der Vorrat leer: 7 % Verluste und −15 Moral je Monat.</li>
+<li><b>Munition</b> (Pfeile, Bolzen, Steine, Pulver): 100 %, +50 % je Munitionswagen. Schützen und Geschütze kämpfen ohne
+Munition schwächer. Nach einer Schlacht ist ein guter Teil verbraucht. Im eigenen Land füllen sich +30 % je Monat auf, mit
+Werkstatt mehr; mit <b>Munition fertigen</b> stellt ein rastendes Heer +25 % je Monat selbst her (bis zum Hochmittelalter in
+Wald, Hügeln, Gebirge, Ebene und Steppe, danach nur mit Werkstatt).</li>
+<li><b>Moral:</b> Ein Heer, das nicht marschiert, gewinnt +10 je Monat im eigenen Land, sonst +4. Siege heben sie um 10,
+Niederlagen kosten 20, Hunger 15.</li>
+</ul>
+
+<h2 id="feldherren">Feldherren</h2>
+<p>Feldherren haben fünf Werte (1–5): <b>Taktik</b> (+5 % Kampfkraft je Punkt), <b>Führung</b> (+2 % Kampfkraft je Punkt
+und größere Heere), <b>Belagerung</b> (+8 % Belagerungskraft je Punkt, schnellere Belagerungswerke), <b>Beweglichkeit</b>
+(+0,5 Bewegung) und <b>Disziplin</b> (mehr Proviant). Sie sammeln Erfahrung in Schlachten (30 für einen Sieg, 10 für eine
+Niederlage) und steigen bis Stufe 8 auf – jede Stufe hebt einen Wert. Ein neuer Feldherr kostet 120 + 40 Gold je Epoche;
+<b>historische Feldherren</b> der Epoche (Caesar, Barbarossa, Saladin …) kosten das Zweieinhalbfache und beginnen auf Stufe 3.
+In einer Schlacht fällt ein Feldherr mit 3 % (Sieg) oder 12 % (Niederlage), wird sein Heer vernichtet mit 50 %.</p>
+
+<h2 id="neutrale">Neutrale Regionen</h2>
+<p>Land ohne Herrn reagiert auf ein einmarschierendes Heer auf eine von drei Arten: <b>Anschluss</b> (die Region schließt
+sich friedlich an), <b>Forderung</b> (sie verlangt Gold – zahlen, angreifen oder abziehen) oder <b>Widerstand</b> (die
+Bewohner verteidigen sich – angreifen oder abziehen). Die Chancen stehen im Seitenfeld der Region: gleiche Kultur hilft (+25,
+verwandte +10, fremde −10), ebenso ein starkes Heer (bis +40), ein guter Ruf und Diplomaten; reiche Regionen sind stolz,
+starke Mauern trotzig, und wer früher geplündert hat, wird gefürchtet. Die Antwort gilt ein Jahr lang – wer abzieht und
+wiederkommt, hört dasselbe.</p>
+
+<h2 id="belagerung">Belagerung und Sturm</h2>
+<p>Eine feindliche Stadt mit Besatzung oder Mauern schließt die Tore. Dann kann man <b>belagern</b>, <b>stürmen</b> oder
+abziehen. Eine Belagerung schließt die Stadt ein: Ihre Vorräte reichen 2 Monate (+3 je Kornspeicher-Stufe, +1 in großen
+Städten) und schwinden jeden Monat; Belagerungswerke wachsen (+0,25 je Monat, mehr mit einem guten Belagerer). Ist der Vorrat
+aufgezehrt, verliert die Besatzung 15 % je Monat, nach drei Hungermonaten oder ohne Verteidiger kapituliert die Stadt. Ein
+<b>Sturm</b> ist eine Schlacht gegen die Mauern: Palisade, Steinmauer und Festung stärken den Verteidiger um 40, 90 und 150 %
+– Kriegsgerät und Belagerungswerke brechen diesen Vorteil zu einem großen Teil. Ab der Steinmauer kämpft ein Angreifer ohne
+Brechkraft mit nur 45 % seiner Stärke.</p>
+
+<h2 id="geraet">Kriegsgerät</h2>
+<p>Kriegsgerät baut eine Werkstatt (Reiter Ausbau einer Region – es geht an das größte Heer dort) oder ein Heer mit
+Pionieren im Feld (<b>Feldgerät</b>). In selbst geführten und angesehenen Schlachten stehen Rammböcke, Geschütze und Schutzdächer
+als echte Einheiten auf dem Feld.</p>
+<div class=tbl><table><tr><th>Gerät</th><th>ab</th><th class=num>Werkstatt</th><th class=num>Gold</th><th class=num>Monate</th>
+<th class=num>Gewicht</th><th class=num>Brechkraft</th><th>Zweck</th></tr><tr><td><b>Sturmleitern</b></td><td>Antike</td><td class=num>–</td><td class=num>25</td><td class=num>1</td><td class=num>0</td><td class=num>0,5</td><td>Leitern für den Sturm auf niedrige Mauern</td></tr><tr><td><b>Rammbock</b></td><td>Antike</td><td class=num>–</td><td class=num>60</td><td class=num>2</td><td class=num>1</td><td class=num>1</td><td>Bricht Tore auf</td></tr><tr><td><b>Schutzdach</b></td><td>Antike</td><td class=num>1</td><td class=num>70</td><td class=num>2</td><td class=num>1</td><td class=num>0,3</td><td>Deckt Sturmtruppen gegen Pfeile und Kugeln</td></tr><tr><td><b>Belagerungsturm</b></td><td>Antike</td><td class=num>2</td><td class=num>160</td><td class=num>3</td><td class=num>2</td><td class=num>1,5</td><td>Rollender Turm – bringt Truppen direkt auf die Mauer · braucht Belagerungskunst</td></tr><tr><td><b>Skorpion</b></td><td>Antike</td><td class=num>1</td><td class=num>80</td><td class=num>2</td><td class=num>0,5</td><td class=num>0,2</td><td>Pfeilgeschütz gegen Verteidiger auf den Mauern</td></tr><tr><td><b>Onager</b></td><td>Antike</td><td class=num>1</td><td class=num>160</td><td class=num>2</td><td class=num>1</td><td class=num>1</td><td>Wurfgeschütz gegen Mauern und Türme</td></tr><tr><td><b>Balliste</b></td><td>Frühmittelalter</td><td class=num>1</td><td class=num>150</td><td class=num>2</td><td class=num>1</td><td class=num>0,6</td><td>Schweres Pfeilgeschütz</td></tr><tr><td><b>Tribok</b></td><td>Hochmittelalter</td><td class=num>2</td><td class=num>230</td><td class=num>3</td><td class=num>2</td><td class=num>2,2</td><td>Gegengewichtsschleuder – zerschmettert Steinmauern · braucht Gegengewichtsschleuder</td></tr><tr><td><b>Bombarde</b></td><td>Hochmittelalter</td><td class=num>3</td><td class=num>300</td><td class=num>3</td><td class=num>2</td><td class=num>3</td><td>Riesige Steinbüchse – das Ende der Burgen · braucht Schießpulver</td></tr><tr><td><b>Feldschlange</b></td><td>Renaissance</td><td class=num>3</td><td class=num>260</td><td class=num>2</td><td class=num>1</td><td class=num>1,6</td><td>Bewegliches Geschütz für Feld und Belagerung</td></tr><tr><td><b>Kanone</b></td><td>Linienzeit</td><td class=num>3</td><td class=num>260</td><td class=num>2</td><td class=num>1</td><td class=num>2,5</td><td>Feldkanone</td></tr><tr><td><b>Mörser</b></td><td>Linienzeit</td><td class=num>3</td><td class=num>250</td><td class=num>2</td><td class=num>1</td><td class=num>2,8</td><td>Steilfeuer über die Mauern</td></tr><tr><td><b>Munitionswagen</b></td><td>Antike</td><td class=num>–</td><td class=num>50</td><td class=num>1</td><td class=num>0,5</td><td class=num>0</td><td>Mehr Pfeile, Bolzen, Steine und Pulver im Tross: +50 % Munition</td></tr><tr><td><b>Trosswagen</b></td><td>Antike</td><td class=num>–</td><td class=num>40</td><td class=num>1</td><td class=num>0,5</td><td class=num>0</td><td>Proviant für einen weiteren Monat</td></tr></table></div>
+
+<h2 id="schlachten">Schlachten</h2>
+<p>Treffen Feinde aufeinander, zeigt ein Fenster beide Seiten mit ihrer Stärke und allen Faktoren – Truppen, Feldherr, Moral,
+Erkenntnisse und Eigenheiten, Gelände und Fluss, Mauern, Winter – und die Siegchance. Dann entscheidet man:</p>
+<ul>
+<li><b>Selbst führen:</b> Die Schlacht wird zur Feldschlacht wie im <a href="feldzug.html">Feldzug</a> – mit Aufstellung,
+Kampfweisen, Kriegsrufen, Nachschub und Ausrüstung aus der Waffenkammer. Die Karte wählt sich nach Gelände und Lage (Burg,
+Flussübergang, Gebirgspass …), das Wetter nach Jahreszeit. <b>Zurück zur Karte</b> in der Aufstellung bricht ab, ohne dass
+gekämpft wurde; <b>Rückzug</b> in der Schlacht zählt als Niederlage. Die Verluste jedes Bataillons zählen auf der Karte, auch
+zerstörtes Kriegsgerät und gefallene Helden. Selbst führen geht am Spiel-PC, solange keine Mitspieler im Browser verbunden sind
+und nicht zwei Menschen gegeneinander kämpfen.</li>
+<li><b>Zusehen:</b> Beide Heere kämpfen von selbst wie bei Auto-Stratego; mit <b>Zu Ende rechnen</b> ist es in Sekunden
+entschieden.</li>
+<li><b>Berechnen:</b> Stärke mal Faktoren, dazu ±10 % Kriegsglück je Seite. Je klarer der Sieg, desto geringer die Verluste
+des Siegers (3–30 %) und desto höher die des Verlierers (30–85 %); Schützen und Geschütze des Siegers verlieren nur die
+Hälfte.</li>
+</ul>
+<p>Der Verlierer zieht sich zurück. Siegt der Angreifer und steht niemand mehr in der Region, fällt sie an ihn – wer
+<b>Bei Sieg plündern</b> wählt, erbeutet Gold, hinterlässt aber Schäden, Unruhe und einen schlechten Ruf. Der Schlachtbericht
+zeigt Verluste, Kriegsglück und was aus der Region wird.</p>
+<div class=shots><figure class=shot><img loading=lazy width=1280 height=720 src="bilder/eroberung/schlacht.jpg" alt="Vor der Schlacht: Stärken, Faktoren und Siegchance"><figcaption>Vor der Schlacht: Stärken, Faktoren und Siegchance</figcaption></figure>
+<figure class=shot><img loading=lazy width=1280 height=720 src="bilder/eroberung/schau.jpg" alt="Zusehen: die Schlacht läuft von selbst"><figcaption>Zusehen: die Schlacht läuft von selbst</figcaption></figure></div>
+
+<h2 id="forschung">Forschung</h2>
+<p>Alle Regionen sammeln Wissen (mehr mit Einwohnern, Wohlstand und Tempeln, große Reiche mit abnehmendem Ertrag). Ohne
+gewählte Erkenntnis sammeln die Gelehrten nur halb so viel. Kennen Nachbarn eine Erkenntnis schon, wird sie bis zu 30 %
+billiger. In der historischen Entwicklung führen die Erkenntnisse des Bereichs <b>Zeitalter</b> in die nächste Epoche – mit
+neuen Truppen und Bauten.</p>
+<figure class=shot><img loading=lazy width=1280 height=720 src="bilder/eroberung/forschung.jpg" alt="Das Fenster Forschung: was als Nächstes erforscht werden kann und was es bringt"><figcaption>Das Fenster Forschung: was als Nächstes erforscht werden kann und was es bringt</figcaption></figure>
+<h3>Antike</h3><div class=tbl><table><tr><th>Erkenntnis</th><th>Bereich</th><th class=num>Punkte</th><th>Voraussetzung</th><th>Wirkung</th></tr><tr><td><b>Eisenpflug</b></td><td>Land &amp; Volk</td><td class=num>60</td><td>–</td><td>+10 % Ernte</td></tr><tr><td><b>Aquädukte</b></td><td>Land &amp; Volk</td><td class=num>105</td><td>Eisenpflug</td><td>+15 % Wachstum, +3 Ordnung</td></tr><tr><td><b>Münzprägung</b></td><td>Handel &amp; Verwaltung</td><td class=num>67</td><td>–</td><td>+10 % Steuern</td></tr><tr><td><b>Straßenbau</b></td><td>Handel &amp; Verwaltung</td><td class=num>90</td><td>Münzprägung</td><td>Straßen 25 % billiger, +0,5 Bewegung</td></tr><tr><td><b>Schuppenpanzer</b></td><td>Waffen &amp; Truppen</td><td class=num>75</td><td>–</td><td>Waffenkammer: Rüstung und Lebenskraft bis Stufe 2</td></tr><tr><td><b>Manipeltaktik</b></td><td>Waffen &amp; Truppen</td><td class=num>90</td><td>Schuppenpanzer</td><td>Waffenkammer: Schaden, Tempo, Moral bis Stufe 2 · +3 % Kampfkraft</td></tr><tr><td><b>Torsionsgeschütze</b></td><td>Belagerung</td><td class=num>82</td><td>–</td><td>Skorpion und Onager wirken stärker (+15 %)</td></tr><tr><td><b>Belagerungskunst</b></td><td>Belagerung</td><td class=num>112</td><td>Torsionsgeschütze</td><td>Belagerungstürme, +15 % Belagerung</td></tr><tr><td><b>Schlachtrufe</b></td><td>Kriegskunst</td><td class=num>75</td><td>–</td><td>Kriegsruf und Ansporn (Stufe 1) in Schlachten</td></tr><tr><td><b>Marschlager</b></td><td>Kriegskunst</td><td class=num>90</td><td>Schlachtrufe</td><td>+1 Monat Proviant, Quartiermeister</td></tr><tr><td><b>Verwaltung &amp; Schrift</b></td><td>Handel &amp; Verwaltung</td><td class=num>120</td><td>Münzprägung</td><td>+5 Ordnung, +15 % Fortschritt</td></tr><tr><td><b>Völkerwanderung</b></td><td>Zeitalter</td><td class=num>330</td><td>Manipeltaktik, Verwaltung &amp; Schrift</td><td>Das Frühmittelalter beginnt: neue Truppen, Gebäude und Ideen</td></tr></table></div><h3>Frühmittelalter</h3><div class=tbl><table><tr><th>Erkenntnis</th><th>Bereich</th><th class=num>Punkte</th><th>Voraussetzung</th><th>Wirkung</th></tr><tr><td><b>Dreifelderwirtschaft</b></td><td>Land &amp; Volk</td><td class=num>105</td><td>–</td><td>+15 % Ernte</td></tr><tr><td><b>Klosterschulen</b></td><td>Land &amp; Volk</td><td class=num>120</td><td>Dreifelderwirtschaft</td><td>+15 % Fortschritt, +3 Ordnung</td></tr><tr><td><b>Lehenswesen</b></td><td>Handel &amp; Verwaltung</td><td class=num>120</td><td>–</td><td>+4 Ordnung, +20 % Rekruten</td></tr><tr><td><b>Steigbügel</b></td><td>Waffen &amp; Truppen</td><td class=num>105</td><td>–</td><td>+10 % Reiterei, Waffenkammer bis Stufe 3</td></tr><tr><td><b>Kettenhemden</b></td><td>Waffen &amp; Truppen</td><td class=num>105</td><td>Steigbügel</td><td>Rüstung und Lebenskraft bis Stufe 3</td></tr><tr><td><b>Langschiffe</b></td><td>Handel &amp; Verwaltung</td><td class=num>105</td><td>–</td><td>Seewege ohne Hafen, +10 % Handel</td></tr><tr><td><b>Kampfwut</b></td><td>Kriegskunst</td><td class=num>135</td><td>–</td><td>Berserkerwut, Kriegsruf Stufe 2</td></tr><tr><td><b>Burgenbau</b></td><td>Belagerung</td><td class=num>135</td><td>–</td><td>Steinmauern, +15 % Mauerverteidigung</td></tr><tr><td><b>Städte &amp; Zünfte</b></td><td>Zeitalter</td><td class=num>480</td><td>Lehenswesen, Kettenhemden</td><td>Das Hochmittelalter beginnt</td></tr></table></div><h3>Hochmittelalter</h3><div class=tbl><table><tr><th>Erkenntnis</th><th>Bereich</th><th class=num>Punkte</th><th>Voraussetzung</th><th>Wirkung</th></tr><tr><td><b>Wassermühlen</b></td><td>Land &amp; Volk</td><td class=num>135</td><td>–</td><td>+15 % Ernte, Bauen 10 % billiger</td></tr><tr><td><b>Städtebünde</b></td><td>Handel &amp; Verwaltung</td><td class=num>150</td><td>–</td><td>+20 % Handel, +5 % Steuern</td></tr><tr><td><b>Wechselbriefe</b></td><td>Handel &amp; Verwaltung</td><td class=num>165</td><td>Städtebünde</td><td>+10 % Steuern, Unterhalt 10 % billiger</td></tr><tr><td><b>Plattenpanzer</b></td><td>Waffen &amp; Truppen</td><td class=num>165</td><td>–</td><td>Waffenkammer bis Stufe 4</td></tr><tr><td><b>Ritterorden</b></td><td>Kriegskunst</td><td class=num>150</td><td>–</td><td>Unverwundbarkeit (Stufe 1), Ansporn Stufe 2</td></tr><tr><td><b>Gegengewichtsschleuder</b></td><td>Belagerung</td><td class=num>150</td><td>–</td><td>Triboke bauen</td></tr><tr><td><b>Schießpulver</b></td><td>Belagerung</td><td class=num>225</td><td>Gegengewichtsschleuder</td><td>Bombarden bauen</td></tr><tr><td><b>Feldschere</b></td><td>Kriegskunst</td><td class=num>135</td><td>–</td><td>Nach Schlachten kehren 15 % der Verwundeten zurück, Sammelruf</td></tr><tr><td><b>Buchdruck</b></td><td>Zeitalter</td><td class=num>630</td><td>Wechselbriefe, Plattenpanzer</td><td>Die Renaissance beginnt</td></tr></table></div><h3>Renaissance</h3><div class=tbl><table><tr><th>Erkenntnis</th><th>Bereich</th><th class=num>Punkte</th><th>Voraussetzung</th><th>Wirkung</th></tr><tr><td><b>Neue Feldfrüchte</b></td><td>Land &amp; Volk</td><td class=num>180</td><td>–</td><td>+20 % Ernte, +10 % Wachstum</td></tr><tr><td><b>Bankwesen</b></td><td>Handel &amp; Verwaltung</td><td class=num>195</td><td>–</td><td>+15 % Steuern, +10 % Handel</td></tr><tr><td><b>Hochseenavigation</b></td><td>Handel &amp; Verwaltung</td><td class=num>195</td><td>–</td><td>Lange Seewege, +15 % Handel</td></tr><tr><td><b>Pike und Schuss</b></td><td>Waffen &amp; Truppen</td><td class=num>195</td><td>–</td><td>Waffenkammer bis Stufe 5, +8 % Fußvolk</td></tr><tr><td><b>Sternfestungen</b></td><td>Belagerung</td><td class=num>210</td><td>–</td><td>Festungen, +20 % Mauerverteidigung</td></tr><tr><td><b>Stehendes Heer</b></td><td>Kriegskunst</td><td class=num>210</td><td>–</td><td>Deckung!, Kriegsruf Stufe 3, +1 Disziplin für alle Feldherren</td></tr><tr><td><b>Aufklärung</b></td><td>Zeitalter</td><td class=num>780</td><td>Bankwesen, Pike und Schuss</td><td>Die Linienzeit beginnt</td></tr></table></div><h3>Linienzeit</h3><div class=tbl><table><tr><th>Erkenntnis</th><th>Bereich</th><th class=num>Punkte</th><th>Voraussetzung</th><th>Wirkung</th></tr><tr><td><b>Kartoffel &amp; Rübe</b></td><td>Land &amp; Volk</td><td class=num>225</td><td>–</td><td>+25 % Ernte</td></tr><tr><td><b>Manufakturen</b></td><td>Handel &amp; Verwaltung</td><td class=num>240</td><td>–</td><td>+15 % Steuern, Bauen 15 % billiger</td></tr><tr><td><b>Levée en masse</b></td><td>Waffen &amp; Truppen</td><td class=num>240</td><td>–</td><td>+40 % Rekruten</td></tr><tr><td><b>Korpssystem</b></td><td>Kriegskunst</td><td class=num>270</td><td>–</td><td>+1 Bewegung, Unverwundbarkeit Stufe 2, Wiederbelebung</td></tr><tr><td><b>Artillerieschule</b></td><td>Belagerung</td><td class=num>240</td><td>–</td><td>+20 % Belagerung, +3 % Kampfkraft</td></tr></table></div>
+
+<h2 id="waffenkammer">Waffenkammer und Kriegskünste</h2>
+<p>Die <b>Waffenkammer</b> verbessert wie im Feldzug ganze Waffengattungen (Schaden, Angriffstempo, Rüstung, Durchschlag,
+Lebenskraft, Tempo, Reichweite, Moral) – in der Berechnung, beim Zusehen und in selbst geführten Schlachten. Wie weit sie
+reicht, bestimmt die Forschung; Bergwerke machen sie billiger. Die Erkenntnisse der <b>Kriegskunst</b> (Schlachtrufe,
+Kampfwut, Ritterorden, Feldschere …) schenken dem Reich Kriegskünste – Kriegsruf, Ansporn, Kampfwut, Unverwundbarkeit und mehr –,
+die in selbst geführten Schlachten als <a href="mechaniken.html#kriegsrufe">Kriegsrufe</a> bereitstehen und die Kampfkraft auch
+in der Berechnung heben.</p>
+<figure class=shot><img loading=lazy width=1280 height=720 src="bilder/eroberung/waffenkammer.jpg" alt="Die Waffenkammer: Stufen je Waffengattung und die Kriegskünste des Reichs"><figcaption>Die Waffenkammer: Stufen je Waffengattung und die Kriegskünste des Reichs</figcaption></figure>
+
+<h2 id="diplomatie">Diplomatie</h2>
+<p>Zwischen zwei Reichen herrscht <b>Krieg</b>, <b>Frieden</b>, ein <b>Nichtangriffspakt</b> oder ein <b>Bündnis</b>; dazu kommt
+die Meinung voneinander. Im Fenster Diplomatie schlägt man vor: Frieden (auch gegen Gold), Nichtangriffspakt, Bündnis,
+Handelsabkommen (mehr Handel), eine Region kaufen, Tribut fordern oder ein Geschenk machen. KI-Reiche antworten sofort und sagen
+warum – Macht, Meinung, Kriegsdauer, gemeinsame Feinde und Kultur zählen; Menschen bekommen den Vorschlag in ihren Posteingang.
+Wer einen Vertrag bricht, verliert 20 Ruf und die Achtung aller Reiche; Verbündete des Angegriffenen ziehen mit in den Krieg.
+Lange Kriege machen ein Reich kriegsmüde (weniger Ordnung).</p>
+
+<h2 id="eigenheiten">Eigenheiten der Reiche</h2>
+<div class=tbl><table><tr><th>Eigenheit</th><th>Wirkung</th><th>Reiche</th></tr><tr><td><b>Straßenbauer</b></td><td>Straßen 30 % billiger, +0,5 Bewegung</td><td>Römisches Reich, Inka-Reich</td></tr><tr><td><b>Legionen</b></td><td>+10 % Fußvolk, Feldherren +1 Disziplin</td><td>Römisches Reich</td></tr><tr><td><b>Seemacht</b></td><td>Seewege ohne Hafen, +10 % Handel</td><td>Angelsachsen, Dänen (Wikinger), Republik Venedig, Krone Aragón</td></tr><tr><td><b>Händlervolk</b></td><td>+25 % Handel</td><td>Karthago, Abbasiden-Kalifat, Emirat von Córdoba, Uigurisches Khaganat, Königreich Sizilien, Republik Venedig, Krone Aragón, Portugal</td></tr><tr><td><b>Reitervolk</b></td><td>+15 % Reiterei, +1 Bewegung, Reiter 20 % billiger</td><td>Partherreich, Xiongnu, Sarmaten, Bulgarisches Reich, Magyaren, Tibetisches Reich, Uigurisches Khaganat, Sultanat der Rum-Seldschuken, Mongolen, Jin-Dynastie (Jurchen), Polen, Mali-Reich</td></tr><tr><td><b>Schrecken der Steppe</b></td><td>Neutrale geben eher auf, verlangen aber mehr</td><td>Xiongnu, Sarmaten, Mongolen</td></tr><tr><td><b>Meisterschützen</b></td><td>+12 % Fernkampf</td><td>Angelsachsen</td></tr><tr><td><b>Ritterlichkeit</b></td><td>+10 % Reiterei, +3 Ordnung</td><td>Frankenreich, Magyaren, Heiliges Römisches Reich, Königreich Sizilien, Polen</td></tr><tr><td><b>Glaubenseifer</b></td><td>+10 % Moral, +4 Ordnung</td><td>Frankenreich, Asturien, Deutscher Orden, Sultanat der Rum-Seldschuken, Königreich Jerusalem, Azteken</td></tr><tr><td><b>Kaiserliche Verwaltung</b></td><td>+12 % Steuern, +3 Ordnung</td><td>Seleukidenreich, Partherreich, Han-China</td></tr><tr><td><b>Diplomaten</b></td><td>Andere Reiche und Neutrale sind 20 % freundlicher</td><td>Byzantinisches Reich</td></tr><tr><td><b>Festungsbauer</b></td><td>+20 % Mauerverteidigung, Bauen 10 % billiger</td><td>Makedonien, Byzantinisches Reich, Bulgarisches Reich, Silla, Heiliges Römisches Reich, Jin-Dynastie (Jurchen), Königreich Jerusalem</td></tr><tr><td><b>Fruchtbares Land</b></td><td>+15 % Ernte, +10 % Wachstum</td><td>Ptolemäerreich, Maurya-Reich, Khmer-Reich</td></tr><tr><td><b>Raubzüge</b></td><td>+50 % Beute, Seewege ohne Hafen</td><td>Dänen (Wikinger)</td></tr><tr><td><b>Kriegselefanten</b></td><td>+4 % Kampfkraft, Elefanten überall</td><td>Karthago, Seleukidenreich, Maurya-Reich, Khmer-Reich</td></tr><tr><td><b>Massenheere</b></td><td>+30 % Rekruten, Truppen 15 % billiger</td><td>Kiewer Rus, Osmanisches Reich, Azteken, Vereinigte Staaten, Zulu</td></tr><tr><td><b>Feuerwaffen</b></td><td>+8 % Fernkampf, +15 % Belagerung</td><td>Osmanisches Reich</td></tr><tr><td><b>Drill</b></td><td>+5 % Kampfkraft, +5 % Moral</td><td>Makedonien, Svear, Yamato (Heian), Deutscher Orden</td></tr><tr><td><b>Gelehrte</b></td><td>+25 % Fortschritt</td><td>Han-China, Abbasiden-Kalifat, Emirat von Córdoba, Silla</td></tr><tr><td><b>Goldreichtum</b></td><td>+15 % Steuern</td><td>Ptolemäerreich, Mali-Reich</td></tr><tr><td><b>Zähigkeit</b></td><td>12 % weniger Verluste, Winter schadet nicht</td><td>Gallier, Germanen, Keltiberer, Britannier, Svear, Kiewer Rus, Tibetisches Reich, Yamato (Heian), Inka-Reich</td></tr><tr><td><b>Heimatkampf</b></td><td>+15 % Kampfkraft in eigenen Regionen</td><td>Gallier, Germanen, Keltiberer, Britannier, Vereinigte Staaten, Zulu</td></tr><tr><td><b>Entdecker</b></td><td>Lange Seewege ohne Hafen, +10 % Handel</td><td>Asturien, Portugal</td></tr></table></div>
+
+<h2 id="mehrspieler">Mehrspieler und Speichern</h2>
+<ul>
+<li><b>Am selben PC:</b> Mehrere Reiche auf <b>Mensch</b> stellen. Vor jedem menschlichen Zug verdeckt ein Bildschirm die
+Karte, bis der nächste Spieler <b>Zug beginnen</b> drückt.</li>
+<li><b>Im Browser:</b> Hauptmenü → Mehrspieler → <b>Eroberung</b>. Mitspieler öffnen die angezeigte Adresse (auch am Handy),
+in der Einrichtung bekommen ihre Reiche <b>Browser 1–3</b>. Jeder sieht seine eigene Ansicht und führt sein Reich, wenn er am Zug
+ist; Schlachten werden berechnet oder angesehen. Trennt sich ein Mitspieler, entscheidet der Spiel-PC für ihn.</li>
+<li><b>Speichern:</b> Nach jedem Monat automatisch, dazu jederzeit im Menü (<b>Spiel speichern</b>,
+<b>Speichern &amp; Hauptmenü</b>). Der Spielstand liegt in <code>eroberung.json</code> im Spielordner.</li>
+</ul>
+</main>
+<footer>Stratego 3D · Version 1.0.8 – Handbuch · erzeugt aus den Spieldaten (231 Einheiten) mit
+<code>python handbuch/erzeugen.py</code></footer>
+<script>
+document.querySelectorAll('table.sortable').forEach(tb=>{
+ tb.querySelectorAll('th.s').forEach((th,i)=>{let asc=true;th.addEventListener('click',()=>{
+  const rows=[...tb.tBodies[0].rows];const col=th.cellIndex;
+  rows.sort((a,b)=>{const x=a.cells[col].dataset.v??a.cells[col].innerText,y=b.cells[col].dataset.v??b.cells[col].innerText;
+   const nx=parseFloat(x),ny=parseFloat(y);const r=(!isNaN(nx)&&!isNaN(ny))?nx-ny:x.localeCompare(y,'de');return asc?r:-r});
+  asc=!asc;rows.forEach(r=>tb.tBodies[0].appendChild(r));});});});
+const q=document.getElementById('q'),fe=document.getElementById('fe'),fc=document.getElementById('fc');
+function flt(){const s=(q?q.value:'').toLowerCase(),e=fe?fe.value:'',c=fc?fc.value:'';
+ document.querySelectorAll('[data-f]').forEach(el=>{const ok=(!s||el.dataset.f.includes(s))&&(!e||el.dataset.era===e)&&(!c||el.dataset.cat===c);
+  el.style.display=ok?'':'none';});}
+[q,fe,fc].forEach(x=>x&&x.addEventListener('input',flt));
+</script></body></html>
